@@ -11,7 +11,7 @@ This profile is my anonymous build-in-public log—tracking daily study notes, h
 - **Next Stage:** Cloud Security (AWS/Azure), AI-for-Security workflows & Blue Team labs
 
 ### 📂 Start Here
-- **[cyberalong-journal](./cyberalong-journal)** — Daily study logs, notes, and lab write-ups
+- **[cyberalong-journal](./cyberalong-journal)** — Daily/weekly study logs, notes, and lab write-ups
 
 ### 🌐 Follow Along
 - **Instagram:** [@cyberalongsam](https://instagram.com/cyberalongsam)
